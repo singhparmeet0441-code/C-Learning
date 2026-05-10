@@ -14,6 +14,7 @@ int main()
     cout << "enter your number: " << endl;
     cin >> number;
     cout << "my number is" << number << endl;
+    
     return 0;
 }
 
